@@ -49,17 +49,18 @@
 
 ---
 
-# 📊 GitHub Analytics:
+# 📊 GitHub Analytics & Metrics:
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.shion.dev/api?username=L17xe&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=L17xe&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=L17xe&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=L17xe&layout=donut&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=L17xe&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="175em" src="https://streak-stats.demolab.com/?user=L17xe&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=L17xe&theme=tokyonight" alt="Profile Summary" />
 </div>
 
 <br/>
@@ -71,5 +72,5 @@
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=L17xe&label=PROFILE%20VIEWS&style=for-the-badge&color=0077B5" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=L17xe&label=PROFILE%20VIEWS&style=for-the-badge&color=7aa2f7" alt="Profile Views" />
 </div>
