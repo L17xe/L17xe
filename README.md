@@ -29,9 +29,6 @@
   <a href="https://instagram.com/miido.mvnsourr" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://mastodon.social/@Mohammed%20Ahmed%20Mansour" target="_blank">
-    <img src="https://img.shields.io/badge/-MASTODON-%232B90D9?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon" />
-  </a>
 </p>
 
 ---
@@ -52,27 +49,27 @@
 
 ---
 
-# 📊 GitHub Stats:
+# 📊 GitHub Analytics:
+
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=L17xe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=L17xe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Langs" />
-  <br/>
-  <img src="https://streak-stats.demolab.com/?user=L17xe&theme=gotham&hide_border=true" alt="GitHub Streak" />
+  <img height="165em" src="https://github-readme-stats.shion.dev/api?username=L17xe&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=L17xe&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
-## 🏆 GitHub Trophies
+<br/>
+
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=L17xe&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies" />
+  <img src="https://streak-stats.demolab.com/?user=L17xe&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
-### 🔝 Top Contributed Repo & Quote
+<br/>
+
 <div align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=L17xe&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Repos" />
-  <br/>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=L17xe&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 </div>
 
 ---
+
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=L17xe&icon=2&color=12" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=L17xe&label=PROFILE%20VIEWS&style=for-the-badge&color=0077B5" alt="Profile Views" />
 </div>
